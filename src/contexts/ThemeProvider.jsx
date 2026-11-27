@@ -3,6 +3,8 @@ import ThemeContext from "./ThemeContext";
 
 /* eslint-disable react/prop-types */
 export const ThemeProvider = ({ children }) => {
+  // const [theme, setTheme] = useState("dark");
+
   const [theme, setTheme] = useState(() => {
     if (typeof window !== "undefined") {
       const saved = localStorage.getItem("theme");
@@ -13,6 +15,7 @@ export const ThemeProvider = ({ children }) => {
         ? "dark"
         : "light";
     }
+
     return "dark";
   });
 
@@ -40,3 +43,12 @@ export const ThemeProvider = ({ children }) => {
     </ThemeContext.Provider>
   );
 };
+
+/* const [theme, setTheme] = useState(() => {
+    if (typeof window !== "undefined") {
+      return localStorage.getItem("theme") || "dark";
+    }
+
+    return "dark";
+  });
+*/

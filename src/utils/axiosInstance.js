@@ -16,3 +16,13 @@ export const axiosInstance = axios.create({
       : "https://mern-stack-portfolio-backend-8509.onrender.com/api/v1",
   withCredentials: true,
 }); */
+
+/* import axios from "axios";
+
+export const axiosInstance = axios.create({
+  baseURL:
+    import.meta.env.MODE === "development"
+      ? "http://localhost:4000/api/v1"
+      : "https://mern-stack-portfolio-backend-six.vercel.app/api/v1",
+  withCredentials: true,
+}); */

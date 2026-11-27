@@ -7,10 +7,10 @@ import {
   Twitter,
 } from "lucide-react";
 
+import { Button } from "@/components/ui/button";
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Typewriter } from "react-simple-typewriter";
-import { Button } from "@/components/ui/button";
 
 import { axiosInstance } from "@/utils/axiosInstance";
 
@@ -69,6 +69,7 @@ const Hero = () => {
             words={[
               "FULL-STACK DEVELOPER",
               "EXPERIENCED WITH REACT & EXPRESS",
+              // "EXPERIENCED WITH NextJS & NestJS",
               "MERN & PERN STACK ENGINEER",
               "REST API & DATABASE ARCHITECT",
               "FROM CONCEPT TO DEPLOYMENT",
