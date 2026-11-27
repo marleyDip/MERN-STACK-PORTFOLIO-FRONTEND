@@ -68,7 +68,7 @@ const Hero = () => {
           <Typewriter
             words={[
               "FULL-STACK DEVELOPER",
-              "EXPERIENCED WITH REACT & EXPRESS",
+              "EXPERIENCED WITH NextJS, REACT & EXPRESS",
               // "EXPERIENCED WITH NextJS & NestJS",
               "MERN & PERN STACK ENGINEER",
               "REST API & DATABASE ARCHITECT",

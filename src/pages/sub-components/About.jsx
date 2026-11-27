@@ -23,7 +23,8 @@ const About = () => {
       name: "Languages",
       icon1: "code-icon.png",
       icon2: "code-icon-dark.png",
-      description: "TypeScript, ReactJs, NextJs, ExpressJs, NestJS, PostgreSQL",
+      description:
+        "TypeScript, ReactJs, NextJs, ExpressJs, MongoDB, PostgreSQL",
     },
     {
       name: "Education",

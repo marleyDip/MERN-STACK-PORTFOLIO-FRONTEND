@@ -204,7 +204,9 @@ const Navbar = () => {
           <div className="flex items-center gap-2">
             {/* Download Resume */}
             <a
-              href="https://drive.google.com/uc?export=download&id=11zJibj20bmlJfBKAfIanDEAROcCAiEES"
+              href="https://drive.google.com/uc?export=download&id=1bLfOjvYXTjbCb1Jrz0lD1_C6KL_Li0SQ"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group relative inline-flex items-center justify-center px-4 py-2 rounded-full shadow-sm border border-black/20 dark:border-white/30 dark:shadow-white/20 text-black dark:text-white font-medium overflow-hidden"
             >
               {/* SVG Wave */}
